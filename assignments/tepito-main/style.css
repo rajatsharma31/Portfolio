@@ -8,6 +8,7 @@ body {
   font-family: 'Cormorant Garamond', Georgia, serif;
   background: #dfe0db;
   color: #111111;
+  overflow-x: hidden;
 }
 
 /* ---------- navbar ---------- */
