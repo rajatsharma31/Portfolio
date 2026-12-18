@@ -15,7 +15,7 @@
                 --turquoise:#0E9F9A;
             }
             body{
-                background:black;
+                /* background:black; */
                 font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             }
             nav{
@@ -23,7 +23,7 @@
                 padding: 11px clamp(50px,5vw,200px);
                 /* margin: auto; */
                 display: flex;align-items: center;justify-content: space-between;
-                background: rgba(6, 6, 46, 0.92);
+                    background: rgba(6, 6, 46, 0.92);
                 color: black;
                 position: sticky;
                 top: 0;
@@ -76,7 +76,6 @@
                 color: var(--white);
                 font-size: clamp(20px,3vw,80px);
                 width: 90%;
-                /* border: 1px solid black; */
                 font-weight: 900;
             }
             
@@ -86,7 +85,6 @@
                 
                 }
                 .con{
-                    /* border: 1px solid black; */
                     position: absolute;
                     top: 0px;  
                     z-index: -100;
@@ -110,12 +108,7 @@
                     display: flex;
                     align-items: center;justify-content: center;flex-direction: column;
                     gap: 5px;
-                    /* background: navy; */
                     border-radius: 10px;
-                    /* margin-left: auto;
-                    margin-right: 40px;
-                    margin-top: 10px;
-                    margin-bottom: 10px; */
                     margin: 10px 20px 10px auto;
                     z-index: 100;
                 }
@@ -139,24 +132,20 @@
                 }
                 .menu{
                     position: absolute;
-                    /* top: calc(100% + 8px); */
                     top: 90px;
                     right: 12px;
                     z-index: 1;
                     min-width: 300px;
-                    /* width: min(260px, calc(100% - 24px)); */
                     flex-direction: column;
                     gap: 5px;
                     align-items: baseline;
                     padding: 12px;
-                    /* background: white; */
                     border-radius: 18px;
                     border: 1px solid rgba(128, 128, 128, 0.265);
                     box-shadow: 0 20px 40px rgba(14, 27, 77, .25);
                     opacity: 0;
                     visibility: hidden;
                     transform: translateY(-10px);
-                    transition: .3s ease-in-out;
                 }
                 .menu a{
                     width: 90%;
@@ -165,7 +154,6 @@
                 #dropdown:checked ~ .menu{
                     opacity: 1;
                     visibility: visible;
-                    /* position: sticky; */
                 }
                 #dropdown:checked ~ section{
                     opacity: .5;
@@ -194,7 +182,6 @@
             <a href="#five">Contact</a>
         </nav>
         <section class="one" id="one">
-            <h1>content one</h1>
         </section>
     </body>
     </html>
