@@ -1,0 +1,30 @@
+.back-btn{
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  z-index: 9999;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #0E1B4D;
+  color: #ffffff;
+  font: 600 15px/1 'Segoe UI', system-ui, sans-serif;
+  text-decoration: none;
+  border-radius: 99px;
+  box-shadow: 0 8px 20px rgba(14, 27, 77, 0.3);
+  transition: background .3s ease, transform .3s ease;
+}
+.back-btn:hover{
+  background: #1E40D8;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px){
+  .back-btn{
+    top: 10px;
+    left: 10px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}

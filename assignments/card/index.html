@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Card</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="../back.css">
+    <style>
+        *{
+            margin: 0;padding: 0;box-sizing: border-box;
+        }
+        .con{
+            height: 100vh;
+            background: radial-gradient(white,lightgrey);
+            display: grid;
+            place-items: center;
+        }
+        .box{
+            height: 600px;
+            width:50%;
+            max-width: 500px;
+            min-width: 320px;
+            background: linear-gradient(135deg,blue,cyan);
+            border-radius:30px;
+            padding: 5px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .inner{
+            height: 100%;width: 100%;
+            border: 1px solid rgba(128, 128, 128, 0.146);
+            background: white;
+            border-radius: 26px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 32px;
+            place-items: center;
+        }
+        .inner::before{
+            content: "";
+            position: absolute;
+            top: -70%;
+            left: -70%;
+            rotate: 25deg;
+            transform: translateX(-50%);
+            height: 200%;
+            width: 50%;
+            background: linear-gradient(90deg,transparent,white,transparent);
+            transition: 1.5s ;
+        }
+        .inner:hover::before{
+            transform: translateX(650%) rotate(25deg);
+        }
+        .b{
+            height: 200px; 
+            width: 200px;
+            background: rgba(255, 255, 255, 0.468);
+            border-radius: 30px;
+        }
+         .circle{
+            width: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-family: sans-serif;
+            background: linear-gradient(135deg,blue,cyan);
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+         }
+         .icons{
+            display: flex;
+            align-items: center;
+            justify-content: space-around;
+            gap: 20px;
+         }
+         .link{
+            height: 80px;
+            width: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 10px;
+            background: rgba(211, 211, 211, 0.255);
+            border-radius: 20px;
+            color: black;
+         }
+         .name{
+            text-align: center;
+            line-height: 2;
+         }
+         h2{
+            font-size: xx-large;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+         }
+         .p{
+            color: blueviolet;   
+            font-weight: 700;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+         }
+         .i{
+            color: blueviolet;
+         }
+         .link:hover .i{
+           color: white;
+        }
+        .link:hover{
+            background: blueviolet;
+            color: white;
+            transform: translateY(-8px);
+         }
+         a{
+            text-decoration: none;
+         }
+         .loc{
+            text-align: center;
+            color: rgb(87, 87, 87);
+         }
+    </style>
+</head>
+<body>
+    <a href="../../assignment.html" target="_top" class="back-btn">← Back</a>
+    <div class="con">
+        <div class="box">
+            <div class="inner">
+                <div class="circle"><h1>RS</h1></div>
+                <div class="name">
+                    <h2>Rohan Sharma</h2>
+                <p class="p">WEB DEVELOPER</p>
+                </div>
+                <!-- buttons -->
+                <div class="icons">
+                    <a href="tel:+919876543210" class="link"><i class="i fas fa-phone"></i>Call</a>
+                    <a href="mailto:xyz@rohan.com" class="link"><i class="i fas fa-envelope"></i>Mail</a>
+                    <a href="wa.me/+919876543321" class="link"><i class="i fab fa-whatsapp"></i>Whatsapp</a> 
+                </div>
+                <div class="loc">
+                    <p>Ajmer, Rajasthan, India</p>
+                    <p>www.rohansharma.dev</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
