@@ -1,6 +1,6 @@
 # Rajat Sharma~ | Student Portfolio Website
 
-A responsive, single-page portfolio website built with plain **HTML5** and **CSS3** as part of the BCA first-year curriculum at **Dezyne École College, Ajmer**.
+A responsive portfolio website built with plain **HTML5** and **CSS3** as part of the BCA first-year curriculum at **Dezyne École College, Ajmer**.
 
 No frameworks, no JavaScript. Just HTML and CSS.
 
@@ -10,7 +10,7 @@ No frameworks, no JavaScript. Just HTML and CSS.
 
 Live : https://rajatsharma31.github.io/Portfolio/
 
-The page has six sections, from top to bottom:
+The home page has these sections, from top to bottom. Assignments open on a separate page (`assignment.html`).
 
 | Section | What it shows |
 |---|---|
@@ -18,10 +18,38 @@ The page has six sections, from top to bottom:
 | **Marquee** | A scrolling strip of skills (HTML5, CSS3, JavaScript, Responsive Design, Flexbox & Grid) |
 | **About** | A sticky photo on the left, with the story, college card and learning path on the right |
 | **Skills** | Six skill cards with progress bars on a dark background |
-| **Assignments** | Six assignment cards with task details and a list of what was done |
 | **Contact** | Banner image, contact details and a message form |
 
 A footer closes the page.
+
+-------
+
+## Assignments
+
+`assignment.html` shows all 20 assignments and projects from the HTML & CSS curriculum. Each card lists the task and what was done, and clicking it opens the project.
+
+| # | Assignment | Task | Folder |
+|---|---|---|---|
+| 1 | [Background](assignments/background-main/index.html) | Full-screen hero banner with a background image | `assignments/background-main/` |
+| 2 | [Newspaper Layout](assignments/newspaper-main/index.html) | Multi-column layout with semantic HTML | `assignments/newspaper-main/` |
+| 3 | [Dynamic Gallery](assignments/Dynamic-Gallery-main/index.html) | Responsive masonry photo gallery | `assignments/Dynamic-Gallery-main/` |
+| 4 | [Flex Box](assignments/flex-box-main/index.html) | Page wireframe using nested Flexbox | `assignments/flex-box-main/` |
+| 5 | [UI/UX Card](assignments/UI-Card-main/index.html) | Modern developer profile card | `assignments/UI-Card-main/` |
+| 6 | [Navbar](assignments/Navbar-main/index.html) | Centered glass-effect navigation bar | `assignments/Navbar-main/` |
+| 7 | [IFrame](assignments/IFrame-main/index.html) | Split-screen viewer that loads projects in an iframe | `assignments/IFrame-main/` |
+| 8 | [Box-Plot](assignments/Box-Plot-main/index.html) | CSS box model shown with nested containers | `assignments/Box-Plot-main/` |
+| 9 | [Electronics Table](assignments/Table-main/index.html) | Styled inventory and billing table | `assignments/Table-main/` |
+| 10 | [Login/Signup Form](assignments/Login-main/index.html) | Login form linked to a sign-up page | `assignments/Login-main/` |
+| 11 | [Animations](assignments/Animation-main/index.html) | Showcase of CSS animations | `assignments/Animation-main/` |
+| 12 | [Pushkar](assignments/Pushkar-main/index.html) | Travel webpage about Pushkar | `assignments/Pushkar-main/` |
+| 13 | [Biography](assignments/tepito-main/index.html) | Photographer portfolio for Alex Tepito | `assignments/tepito-main/` |
+| 14 | [Pasta Recipe](assignments/ingredient/index.html) | Recipe page with a checkable ingredient list | `assignments/ingredient/` |
+| 15 | [Quote of the Day](assignments/quote/index.html) | Quote card with a CSS-only color theme switcher | `assignments/quote/` |
+| 16 | [Business Card](assignments/card/index.html) | Digital business card for a web developer | `assignments/card/` |
+| 17 | [Event Countdown](assignments/Countdown/index.html) | Countdown page for Tech Fest 2026 | `assignments/Countdown/` |
+| 18 | [Responsive Navbar](assignments/Responsive-navbar/index.html) | Navbar with a mobile hamburger menu | `assignments/Responsive-navbar/` |
+| 19 | [Pricing Table](assignments/subscription/index.html) | Pricing page with a monthly/yearly switch | `assignments/subscription/` |
+| 20 | [Hover Image Cards](assignments/hover/index.html) | Three image cards with hover effects | `assignments/hover/` |
 
 -------
 
@@ -45,11 +73,13 @@ A footer closes the page.
 
 ```
 Project/
-├── index.html     # all the page content
-├── style.css      # all the styling
-├── laptop.jpg     # hero section photo
-├── about.jpg      # about section photo
-├── contact.jpg    # contact banner photo
+├── index.html       # home page content
+├── assignment.html  # list of all 20 assignments
+├── assignments/     # one folder per assignment, each with its own index.html
+├── style.css        # shared styling
+├── laptop.jpg       # hero section photo
+├── about.jpg        # about section photo
+├── contact.jpg      # contact banner photo
 └── README.md
 ```
 
@@ -60,7 +90,7 @@ Project/
 ## How to run
 
 1. Download or clone the project folder.
-2. Keep `index.html`, `style.css` and the images in the same folder.
+2. Keep `index.html`, `assignment.html`, `style.css`, the images and the `assignments/` folder together.
 3. Double-click `index.html` to open it in your browser.
 
 An internet connection is needed the first time, because the fonts and icons load from the web.
