@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Pricing Table</title>
     <style>
         *{
             margin: 0;
@@ -71,21 +71,41 @@
         .card:hover{    
             box-shadow:0 2px 50px rgba(0, 0, 0, 0.31);
         }
+       
         .c2{
-            border: 2px solid red;
+            padding: 4px;
+            background: linear-gradient(135deg,red,orange);
+            translate: 0 -5px;
+        }
+        .inner{
+            height: 390px;
+            width: 100%;
+            background: white;
+            border-radius: 15px;
             position: relative;
+            display: flex;                
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .inner p{
+            line-height: 2;        
         }
         .most{
-            position: absolute;
-            top: -32px;
-            padding: 2px 15px;
-            translate: 75% 50%;
+            height: 30px;
             background: red;
             color: white;
-            font-weight: 800;
+            position: absolute;
+            top: 0;                      
+            left: 50%;                    
+            translate: -50% -50%;          
             border-radius: 99px;
-            font-size: 10px;
-            left: 40px;
+            padding: 0 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: small ;
+            font-weight: 700;
         }
         .card h2{
             font-weight: 700;
@@ -157,22 +177,20 @@
                 <button class="st">Get Started</button>
             </div>
             <div class="card c2">
-                <div class="most">MOST POPULAR</div>
-                <h2>Pro</h2>
-
-                <div class="mm">
-                    <big>$19</big><span>/mo</span>
-                </div>
-                <div class="change">
-                    <big>$182</big><span>/yr</span>  
-                </div>
-
-                <div class="pre">
+                <div class="inner">
+                    <div class="most">MOST POPULAR</div>
+                    <h1>Pro</h1>
+                    <div class="mm">
+                        <strong><big>$19</big></strong>/mo
+                    </div>
+                    <div class="change">
+                        <strong><big>$182</big></strong>/yr
+                    </div>
                     <p>5 Website</p>
                     <p>Priority Support</p>
                     <p>10 GB Storage</p>
+                    <button class="st red">Get Started</button>
                 </div>
-                <button class="st red">Get Started</button>
             </div>
             
             <div class="card c3">
