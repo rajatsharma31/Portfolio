@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: rgb(215, 215, 215);
+        }
+        .cards{
+            /* border: 1px solid black; */
+            height: 68vh;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            margin-top: 100px;
+        }
+        .card{
+            height: 88%;
+            width: 28%;
+            /* border: 1px solid black; */
+            border-radius: 30px;
+            background-color: white;
+            box-shadow: 0px 5px 20px black;
+            /* position: relative; */
+            overflow: hidden;
+        }
+        .ef{
+            position: relative;
+            bottom: 20%;
+            z-index: 5;
+            padding: 20px;
+            translate: 0 32%;
+            transition: .7s;
+            color: white;
+        }
+        .logo{
+            background: yellow;
+            width: fit-content;
+            padding: 6px 15px 5px 15px ;
+            border-radius: 99px;
+            margin: 0 0 10px 0;
+            color: black;
+        }
+        img{
+            height: 100%;
+            width: 100%;
+            transition: .5s;
+            filter: grayscale(100%);
+        }
+        .card:hover img{
+            filter: grayscale(0%);
+            scale: 1.1;
+        }
+        .card:hover .ef{
+            translate: 0;
+        }
+    </style>
+</head>
+<body>
+        </div>
+        <div class="cards">
+            <div class="card c1">
+                <img src="images/images.jpg" alt="">
+                <div class="ef">
+                    <div class="logo">NATURE</div>
+                    <p> Plant life of a region.</p>
+                </div>
+            </div>  
+            <div class="card c2">
+                <img src="images/image2.jpg" alt="">
+                <div class="ef">
+                    <div class="logo">TRAVEL</div>
+                    <p> A long pause between flights.</p>
+                </div>
+            </div>
+            <div class="card c3">
+                <img src="images/images3.jpg" alt="">
+                <div class="ef">
+                    <div class="logo">URBAN</div>
+                    <p>Tall buildings, busy streets, bright lights.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
