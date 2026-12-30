@@ -1,57 +1,70 @@
-# Rajat Sharma~ | Student Portfolio Website
+# Rajat Sharma | Student Portfolio Website
 
 A responsive portfolio website built with plain **HTML5** and **CSS3** as part of the BCA first-year curriculum at **Dezyne École College, Ajmer**.
 
-No frameworks, no JavaScript. Just HTML and CSS.
+It has a main portfolio page and a separate **Assignments** page. Every assignment card opens its own small project.
+
+No frameworks. Everything is HTML and CSS.
 
 ---
 
 ## Preview
 
-Live : https://rajatsharma31.github.io/Portfolio/
+Live: https://rajatsharma31.github.io/Portfolio/
 
-The home page has these sections, from top to bottom. Assignments open on a separate page (`assignment.html`).
+The main page has six sections, from top to bottom:
 
 | Section | What it shows |
 |---|---|
 | **Home** | Name, short intro, buttons, social icons, and a photo in an arch frame with a rotating dashed circle |
 | **Marquee** | A scrolling strip of skills (HTML5, CSS3, JavaScript, Responsive Design, Flexbox & Grid) |
 | **About** | A sticky photo on the left, with the story, college card and learning path on the right |
-| **Skills** | Six skill cards with progress bars on a dark background |
+| **Skills** | Skill cards on a dark background |
+| **Assignments** | A preview of my assignments, with a link to the full Assignments page |
 | **Contact** | Banner image, contact details and a message form |
 
 A footer closes the page.
 
--------
+---
 
-## Assignments
+## Assignments page
 
-`assignment.html` shows all 20 assignments and projects from the HTML & CSS curriculum. Each card lists the task and what was done, and clicking it opens the project.
+`assignment.html` lists all of my assignments as cards in a 3-column grid. Each card shows:
 
-| # | Assignment | Task | Folder |
+- a colored header with an icon
+- the title of the project
+- the task, written in one line
+- four points about what I built
+
+Clicking a card opens that project's own page. Hovering a card lifts it and adds a shadow.
+
+### All assignments
+
+| No. | Project | Folder | What it shows |
 |---|---|---|---|
-| 1 | [Background](assignments/background-main/index.html) | Full-screen hero banner with a background image | `assignments/background-main/` |
-| 2 | [Newspaper Layout](assignments/newspaper-main/index.html) | Multi-column layout with semantic HTML | `assignments/newspaper-main/` |
-| 3 | [Dynamic Gallery](assignments/Dynamic-Gallery-main/index.html) | Responsive masonry photo gallery | `assignments/Dynamic-Gallery-main/` |
-| 4 | [Flex Box](assignments/flex-box-main/index.html) | Page wireframe using nested Flexbox | `assignments/flex-box-main/` |
-| 5 | [UI/UX Card](assignments/UI-Card-main/index.html) | Modern developer profile card | `assignments/UI-Card-main/` |
-| 6 | [Navbar](assignments/Navbar-main/index.html) | Centered glass-effect navigation bar | `assignments/Navbar-main/` |
-| 7 | [IFrame](assignments/IFrame-main/index.html) | Split-screen viewer that loads projects in an iframe | `assignments/IFrame-main/` |
-| 8 | [Box-Plot](assignments/Box-Plot-main/index.html) | CSS box model shown with nested containers | `assignments/Box-Plot-main/` |
-| 9 | [Electronics Table](assignments/Table-main/index.html) | Styled inventory and billing table | `assignments/Table-main/` |
-| 10 | [Login/Signup Form](assignments/Login-main/index.html) | Login form linked to a sign-up page | `assignments/Login-main/` |
-| 11 | [Animations](assignments/Animation-main/index.html) | Showcase of CSS animations | `assignments/Animation-main/` |
-| 12 | [Pushkar](assignments/Pushkar-main/index.html) | Travel webpage about Pushkar | `assignments/Pushkar-main/` |
-| 13 | [Biography](assignments/tepito-main/index.html) | Photographer portfolio for Alex Tepito | `assignments/tepito-main/` |
-| 14 | [Pasta Recipe](assignments/ingredient/index.html) | Recipe page with a checkable ingredient list | `assignments/ingredient/` |
-| 15 | [Quote of the Day](assignments/quote/index.html) | Quote card with a CSS-only color theme switcher | `assignments/quote/` |
-| 16 | [Business Card](assignments/card/index.html) | Digital business card for a web developer | `assignments/card/` |
-| 17 | [Event Countdown](assignments/Countdown/index.html) | Countdown page for Tech Fest 2026 | `assignments/Countdown/` |
-| 18 | [Responsive Navbar](assignments/Responsive-navbar/index.html) | Navbar with a mobile hamburger menu | `assignments/Responsive-navbar/` |
-| 19 | [Pricing Table](assignments/subscription/index.html) | Pricing page with a monthly/yearly switch | `assignments/subscription/` |
-| 20 | [Hover Image Cards](assignments/hover/index.html) | Three image cards with hover effects | `assignments/hover/` |
+| 1 | Background | `background-main` | Full-screen hero banner with a background image and overlay |
+| 2 | Newspaper Layout | `newspaper-main` | Multi-column layout with semantic HTML |
+| 3 | Dynamic Gallery | `Dynamic-Gallery-main` | Responsive masonry photo gallery |
+| 4 | Flex Box | `flex-box-main` | Page wireframe made with nested Flexbox |
+| 5 | UI/UX Card | `UI-Card-main` | Developer profile card |
+| 6 | Navbar | `Navbar-main` | Centered glass-effect navigation bar |
+| 7 | IFrame | `IFrame-main` | Split-screen viewer that loads projects in an iframe |
+| 8 | Box-Plot | `Box-Plot-main` | CSS box model shown with nested containers |
+| 9 | Electronics Table | `Table-main` | Styled inventory and billing table |
+| 10 | Login/Signup Form | `Login-main` | Login form linked to a sign-up page |
+| 11 | Animations | `Animation-main` | Showcase of CSS animations and loaders |
+| 12 | Pushkar | `Pushkar-main` | Travel webpage with a three-column layout |
+| 13 | Biography | `tepito-main` | Photographer portfolio page for Alex Tepito |
+| 14 | Pasta Recipe | `ingredient` | Recipe card with a checkable ingredient list |
+| 15 | Quote of the Day | `quote` | Quote card with a color theme switcher |
+| 16 | Business Card | `card` | Digital business card with a shine effect |
+| 17 | Event Countdown | `Countdown` | Tech Fest page with an animated gradient background |
+| 18 | Responsive Navbar | `Responsive-navbar` | Navbar with a mobile hamburger menu |
+| 19 | Pricing Table | `subscription` | Pricing page with a monthly and yearly switch |
+| 20 | Hover Image Cards | `hover` | Image cards with grayscale to color hover effects |
+| 21 | Floating Label Login | `floating-login` | Login form with floating labels |
 
--------
+---
 
 ## Features
 
@@ -62,8 +75,9 @@ A footer closes the page.
 - Floating HTML5 and CSS3 tags in the hero section
 - Smooth zoom on the hero photo when hovered
 - Slow automatic zoom on the contact banner image
+- A separate Assignments page where every card links to its own project
 - Hover lift and shadow on the assignment cards
-- Progress bars with a gradient fill in the Skills section
+- A Back button on the assignment pages that returns to the Assignments page
 - Contact form that opens the visitor's email app
 - Colors and fonts controlled from one place using CSS variables
 
@@ -72,35 +86,43 @@ A footer closes the page.
 ## Project structure
 
 ```
-Project/
-├── index.html       # home page content
-├── assignment.html  # list of all 20 assignments
-├── assignments/     # one folder per assignment, each with its own index.html
-├── style.css        # shared styling
-├── laptop.jpg       # hero section photo
-├── about.jpg        # about section photo
-├── contact.jpg      # contact banner photo
+Portfolio/
+├── index.html           # main portfolio page
+├── assignment.html      # page with all assignment cards
+├── style.css            # styling for both pages
+├── laptop.jpg           # hero section photo
+├── about.jpg            # about section photo
+├── contact.jpg          # contact banner photo
+├── assignments/
+│   ├── back.css         # shared style for the Back button
+│   ├── background-main/
+│   ├── newspaper-main/
+│   ├── Dynamic-Gallery-main/
+│   ├── ...              # one folder per project, each with its own index.html
+│   └── hover/
 └── README.md
 ```
 
-> Make sure the three image files have exactly these names, or update the `src` in `index.html`.
+> Make sure the image files have exactly these names, or update the `src` in `index.html`.
 
 ---
 
 ## How to run
 
 1. Download or clone the project folder.
-2. Keep `index.html`, `assignment.html`, `style.css`, the images and the `assignments/` folder together.
+2. Keep every file in the same folders as shown above.
 3. Double-click `index.html` to open it in your browser.
 
 An internet connection is needed the first time, because the fonts and icons load from the web.
+
+Some assignments (for example the one that reads files with `fetch()`) need a local server, such as the VS Code **Live Server** extension, or GitHub Pages.
 
 ---
 
 ## Built with
 
 - **HTML5**: semantic structure
-- **CSS3**: Flexbox, Grid, variables, transitions, keyframe animations, media queries
+- **CSS3**: Flexbox, Grid, variables, transitions, keyframe animations, `:has()`, media queries
 - **Google Fonts**: Bricolage Grotesque (headings) and Figtree (body text)
 - **Font Awesome 6**: icons
 
@@ -120,7 +142,7 @@ All colors are set once at the top of `style.css` in `:root`.
 | `--turquoise` | `#0E9F9A` | accents and progress bars |
 | `--marigold` | `#FFB627` | yellow highlights |
 
-To change the look of the whole site, edit these values.
+The header of each assignment card uses one of four colors: blue (`--cobalt`), green (`--turquoise`), gold (`--marigold`) and dark (`--ink`).
 
 ---
 
@@ -128,7 +150,7 @@ To change the look of the whole site, edit these values.
 
 | Screen width | Layout |
 |---|---|
-| Above 1024px | Full desktop layout |
+| Above 1024px | Full desktop layout, 3 assignment cards per row |
 | 601px to 1024px | Tablet: sections stack, cards show 2 per row |
 | 600px and below | Mobile: single column, smaller text and images |
 
@@ -136,10 +158,20 @@ The responsive CSS is at the very end of `style.css`.
 
 ---
 
+## How to add a new assignment
+
+1. Put the project in `assignments/your-folder/index.html`.
+2. Copy an existing card in `assignment.html` and change the link, icon, title, task and the four points.
+3. Pick a header color: `blue`, `green`, `gold` or `dark`.
+4. Update the number in the line "All 21 assignments and projects".
+5. To add a Back button to the new page, link `../back.css` in its `<head>` and add this right after `<body>`:
+   `<a href="../../assignment.html" target="_top" class="back-btn">← Back</a>`
+
+---
+
 ## How to customize
 
 - **Name and text:** edit the content in `index.html`.
-- **Skill levels:** in each skill card, change the number in `style="width:95%"` and the percentage text next to it.
 - **Marquee speed:** change `20s` in `.track { animation: scroll 20s ... }`. A smaller number is faster.
 - **Circle speed:** change `25s` in `.dashed` (hero) or `50s` in `.skills-circle` (skills).
 - **Contact email:** change the address in the form's `action="mailto:..."`.
@@ -154,7 +186,9 @@ The responsive CSS is at the very end of `style.css`.
 - Using CSS variables to keep colors consistent
 - Creating animations with `@keyframes` and `transition`
 - Using `position: sticky` for the About photo
-- Styling forms, cards and hover effects
+- Building interactive parts with only CSS (checkbox and radio toggles, `:has()`, `:focus`)
+- Styling forms, cards, tables and hover effects
+- Organizing many small projects in one website
 
 ---
 
