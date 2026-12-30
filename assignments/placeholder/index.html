@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .con{
+            height: 98vh;
+            width: 207vh;
+            /* background: linear-gradient(90deg, skyblue,purple 80%); */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        form{
+            height: 60vh;
+            width: 60vh;
+            background-color: white;
+            border-radius: 30px;
+            border: 2px solid blue;
+        }
+        h1{
+            height: 10%;
+            text-align: center;
+            margin-top: 5%;
+        }
+        .email, .password, .login{
+            /* border: 1px solid black; */
+            width: 80%;
+            margin: auto;
+            margin-top: 5%;
+            height: 20%;
+        }
+        input{
+            height: 60%;
+            width: 100%;
+            font-size: 100%;
+            margin-top: 5%;
+        }
+        p{
+            margin-top: 5%;
+        }
+        #login{
+            background:blue;
+            border-radius: 20px;
+            border: none;
+            color: white;
+        }
+        .password>p{
+            color: grey;
+            font-style: italic;
+        }
+        .login>p{
+            text-align: center;
+        }
+        a{
+            text-decoration: none;
+            font-style: italic;
+        }
+        #login:hover{
+            cursor: pointer;
+        }
+        #m{
+            position: absolute;
+            left: 40%;
+            top: 39%;
+        }
+        #mail:focus + #m,#mail:not(:placeholder-shown)+#m{
+            top: 36%;
+            left: 39%   ;
+            font-size: smaller;
+        }
+        #p{
+            position: absolute;
+            left: 40%;
+            top: 56.5%;
+        }
+        #pass:focus  + #p,#pass:not(:placeholder-shown)+#p{
+            top: 53%;
+            left: 39%;
+            font-size: smaller;
+        }
+        .show{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <form action="">
+            <h1>Welcome Back</h1>
+            <div class="email">
+                <label for="">Email</label>
+                <br>
+                <input type="email" placeholder=" " id="mail">
+                <label for="mail" id="m">Enter Email</label>
+
+            </div>
+            <br>
+            <div class="password">
+                <label for="">Password</label>
+                <br>
+                <input type="password" placeholder=" " id="pass">
+                <label for="pass" id="p">Enter Password</label>
+
+                <p class="show">Show Password</p>
+            </div>
+            <br>
+            <div class="login">
+                <input type="button" value="Login" id="login">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+</body>
+</html>
