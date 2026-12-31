@@ -20,7 +20,7 @@
         }
         .con{
             height: 98vh;
-            width: 207vh;
+            width: 100%;           
             display: flex;
             align-items: center;
             justify-content: center;
@@ -69,27 +69,27 @@
             text-decoration: none;
             font-style: italic;
         }
+        .email, .password, .login{
+            width: 80%;
+            margin: auto;
+            margin-top: 5%;
+            height: 20%;
+            position: relative;    
+        }
         #login:hover{
             cursor: pointer;
         }
-        #m{
+        #m, #p{
             position: absolute;
-            left: 40%;
-            top: 39%;
+            left: 3%;
+            bottom: 30%;
+            translate: 0 50%;
         }
-        #mail:focus + #m,#mail:not(:placeholder-shown)+#m{
-            top: 36%;
-            left: 39%   ;
-            font-size: smaller;
-        }
-        #p{
-            position: absolute;
-            left: 40%;
-            top: 56.5%;
-        }
-        #pass:focus  + #p,#pass:not(:placeholder-shown)+#p{
-            top: 53%;
-            left: 39%;
+        #mail:focus + #m, #mail:not(:placeholder-shown) + #m,
+        #pass:focus + #p, #pass:not(:placeholder-shown) + #p{
+            left: 1%;
+            bottom: 42%;
+            translate: 0;
             font-size: smaller;
         }
         .show{
