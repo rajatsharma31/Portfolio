@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: black;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;            /* centers everything left to right */
+            justify-content: space-evenly;  /* spreads the 3 parts evenly top to bottom */
+            text-align: center;
+        }
+        p{
+            color: white;
+            font-size: 4vh;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+        }
+        .mid{
+            color: white;
+            display: flex;
+            justify-content: center;
+        }
+        .circle{
+            --p: 65;
+            height: 250px;
+            width: 250px;
+            border-radius: 50%;
+            background: conic-gradient(#f1c40f calc(var(--p) * 1%), #2d3436 0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .inner{
+            height: 85%;
+            width: 85%;
+            background-color: black;
+            border-radius: 50%;
+            display: flex;                  /* the text now sits inside the circle */
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        } 
+        .per{
+            color: #f1c40f;
+            font-size: 50px;
+            font-weight: bolder;
+        }
+        .year{
+            color: gray;
+            font-size: 20px;
+        }
+        .count{
+            /* border: 1px solid white; */
+            height: 20vh;
+            width: 90vh;
+            max-width: 90%;                 /* keeps it inside small screens */
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .card{
+            background: rgb(28, 28, 28);
+            height: 100%;
+            width: 30%;
+            background-color: #f1c40f;
+            padding-top: 4px;
+            border-radius: 30px;
+        }
+        .inner-card{
+            border-radius: 29px;
+            height: 100%;
+            background: rgb(18, 18, 18);
+            display: flex;
+            align-items: center;justify-content: center;
+            flex-direction: column;
+            font-size: 20px;
+        }
+        .inner-card>h1, .inner-card>pre{
+            color: white;
+        }
+        .inner-card>pre{
+            color: gray;
+        }
+    </style>
+</head>
+<body>
+    <p>COUNTING DOWN TO NEW YEAR</p>
+    <div class="mid">
+        <div class="circle">
+            <div class="inner">
+                <p class="per">65%</p>
+                <p class="year">YEAR PASSED</p>
+            </div>
+        </div>
+    </div>
+    <div class="count">
+        <div class="card">
+            <div class="inner-card">
+                <h1>12</h1>
+                <pre>DAYS LEFT</pre>
+            </div>
+        </div><div class="card">
+            <div class="inner-card">
+                <h1>08</h1>
+                <pre>HOURS LEFT</pre>
+            </div>
+        </div><div class="card">
+            <div class="inner-card">
+                <h1>45</h1>
+                <pre>MINUTES LEFT</pre>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
